@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/vanshikabinani/leetcode/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/vanshikabinani/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0189-rotate-array](https://github.com/vanshikabinani/leetcode/tree/master/0189-rotate-array) |
+| [0238-product-of-array-except-self](https://github.com/vanshikabinani/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/vanshikabinani/leetcode/tree/master/0274-h-index) |
 | [0380-insert-delete-getrandom-o1](https://github.com/vanshikabinani/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
 ## Math
@@ -48,4 +49,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/vanshikabinani/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/vanshikabinani/leetcode/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
